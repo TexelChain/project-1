@@ -2,7 +2,7 @@ import { FastifyCorsOptions } from '@fastify/cors';
 
 export const allowedOrigins = [
   'http://localhost:5173',
-  'https://texelchaincore.org',
+  'https://texelcrypt.org',
 ];
 
 export const corsOptions: FastifyCorsOptions = {
